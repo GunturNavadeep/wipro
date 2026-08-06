@@ -1,0 +1,53 @@
+TM1 - Introduction to RDBMS
+Normalization
+
+1. 1NF
+
+Member_Id  First_Name  Last_Name  Hobby
+
+101  Jayson  Mark  Cricket
+101  Jayson  Mark  Swimming
+101  Jayson  Mark  Football
+102  Ram  Ganesh  Swimming
+102  Ram  Ganesh  Running
+102  Ram  Ganesh  Music
+103  Raj  Kishore  Dancing
+103  Raj  Kishore  Singing
+103  Raj  Kishore  Running
+
+
+2. 2NF
+
+Table 1:
+
+EmpNo  Training
+
+101  Oracle SQL
+101  Java
+102  Oracle SQL
+
+Table 2:
+
+Training  Training_Date  Dept
+
+Oracle SQL  12-Aug-2015  TT
+Java  21-Aug-2015  BU
+
+
+3. 3NF
+
+Table 1:
+
+Member_Id  First_Name  Last_Name  Sports
+
+101  Rajesh  Chand  Cricket
+102  Jayesh  Raj  Hockey
+103  Mark  Dorson  Football
+
+Table 2:
+
+Sports  Fees
+
+Cricket  100
+Hockey  80
+Football  90
